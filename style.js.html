@@ -1,0 +1,13 @@
+function showMessage(feeling) {
+  let message = "";
+
+  if (feeling === "tired") {
+    message = "Feeling tired, but still trying to finish the day.";
+  } else if (feeling === "calm") 
+    message = "Everything feels calm and manageable today.";
+   else if (feeling === "motivated") {
+    message = "Feeling motivated and ready to do tasks.";
+  }
+
+  document.getElementById("message").innerText = message;
+}
